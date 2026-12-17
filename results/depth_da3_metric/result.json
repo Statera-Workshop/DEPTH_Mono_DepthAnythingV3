@@ -1,0 +1,34 @@
+{
+  "model": "depth_da3_metric",
+  "group": "DEPTH",
+  "stage": "S-infer",
+  "metric": "delta1_medscaled_KITTI5k",
+  "value": 0.9030487864582767,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.3848
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 18:09:08",
+  "extra": {
+    "item": "DepthAnythingV3",
+    "hf": "depth-anything/DA3METRIC-LARGE",
+    "split": "all image_2",
+    "images": 200,
+    "invalid_images": 0,
+    "inverted_images": 0,
+    "sec_per_image": 0.057,
+    "absrel": 0.1002,
+    "d1": 0.903,
+    "const_d1": 0.2848,
+    "absrel_metric": 0.1377,
+    "peak_vram_gb": 1.91,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.047,
+  "end": "2026-12-17 18:11:56"
+}

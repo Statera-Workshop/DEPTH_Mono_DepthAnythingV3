@@ -1,0 +1,607 @@
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[97m[INFO ] using MLP layer as FFN[0m
+[97m[INFO ] Processed Images Done taking 0.015289306640625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.614760160446167 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00045013427734375 seconds[0m
+0/200 0.0 min
+[97m[INFO ] Processed Images Done taking 0.011955976486206055 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0348200798034668 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018978118896484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011098623275756836 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.034559011459350586 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018215179443359375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010773420333862305 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.034557342529296875 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001804828643798828 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011965513229370117 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03314399719238281 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001881122589111328 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011390447616577148 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030770063400268555 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002918243408203125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00938272476196289 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03076028823852539 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019621849060058594 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00987863540649414 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030540943145751953 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001823902130126953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009420394897460938 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02909708023071289 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017833709716796875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009402751922607422 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02943563461303711 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00020623207092285156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011247634887695312 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029221057891845703 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018525123596191406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.012274503707885742 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0297698974609375 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01128840446472168 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029468059539794922 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001766681671142578 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009487628936767578 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029452085494995117 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.016186237335205078 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02913808822631836 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018024444580078125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01564955711364746 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029214859008789062 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017714500427246094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010942220687866211 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029294967651367188 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001766681671142578 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.012319326400756836 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029565095901489258 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.017058134078979492 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02941751480102539 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002827644348144531 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011420726776123047 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029160261154174805 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001780986785888672 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009927749633789062 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029114484786987305 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017762184143066406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009578943252563477 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029690027236938477 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001761913299560547 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00849151611328125 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029850244522094727 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017499923706054688 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011460304260253906 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029122591018676758 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01736164093017578 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02948617935180664 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017786026000976562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.013432502746582031 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0294189453125 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017833709716796875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009562969207763672 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02952408790588379 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017642974853515625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009043216705322266 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02922654151916504 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001926422119140625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00951385498046875 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02964186668395996 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018286705017089844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010303974151611328 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029659509658813477 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017762184143066406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011315107345581055 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029099702835083008 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018024444580078125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009457111358642578 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029611587524414062 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017976760864257812 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00893712043762207 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029708147048950195 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018167495727539062 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009488344192504883 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029111146926879883 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017642974853515625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011197566986083984 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0301058292388916 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019431114196777344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009645462036132812 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02971339225769043 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000179290771484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008559465408325195 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02907395362854004 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.012544870376586914 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03068232536315918 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019359588623046875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.017391443252563477 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029532432556152344 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001819133758544922 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01666402816772461 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02939581871032715 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017786026000976562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00833582878112793 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0299530029296875 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001780986785888672 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009183406829833984 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02909088134765625 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009477615356445312 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02987384796142578 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018930435180664062 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009726285934448242 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029569625854492188 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009014606475830078 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029115915298461914 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009051799774169922 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029905319213867188 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001838207244873047 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009367942810058594 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029355525970458984 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001888275146484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010319709777832031 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029107093811035156 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018286705017089844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009713172912597656 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030523061752319336 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017762184143066406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009439706802368164 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029143571853637695 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017714500427246094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.016205549240112305 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02908802032470703 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+50/200 0.1 min
+[97m[INFO ] Processed Images Done taking 0.01645374298095703 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029148340225219727 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018095970153808594 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009357690811157227 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029306650161743164 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018072128295898438 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009388208389282227 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02998065948486328 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001785755157470703 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01003265380859375 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029409170150756836 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002655982971191406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011099100112915039 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02989029884338379 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009113073348999023 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030089139938354492 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018334388732910156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.015077829360961914 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029082775115966797 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017547607421875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009530782699584961 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02908182144165039 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001780986785888672 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.014327526092529297 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03039407730102539 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001838207244873047 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.013003349304199219 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029541730880737305 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018095970153808594 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010882139205932617 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02982473373413086 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017642974853515625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009159088134765625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02938699722290039 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002892017364501953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009811878204345703 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029489517211914062 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001804828643798828 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010734081268310547 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030292987823486328 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00028824806213378906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01041102409362793 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02943110466003418 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010250568389892578 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029170751571655273 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001842975616455078 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010224342346191406 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029972076416015625 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029277801513671875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00834345817565918 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029840707778930664 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018548965454101562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00903010368347168 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02930474281311035 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000202178955078125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009371757507324219 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030254602432250977 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017547607421875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.014031410217285156 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029659271240234375 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018858909606933594 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009251117706298828 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0293886661529541 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017833709716796875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010074138641357422 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029125690460205078 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018453598022460938 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008168935775756836 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029887676239013672 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002834796905517578 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009377717971801758 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029494047164916992 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002884864807128906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010286808013916016 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029285430908203125 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018978118896484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008570432662963867 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02997732162475586 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009779691696166992 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02950119972229004 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029158592224121094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010090112686157227 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02919936180114746 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001857280731201172 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008556604385375977 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029783964157104492 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001766681671142578 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.012973546981811523 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02996063232421875 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009877681732177734 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029067039489746094 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008281946182250977 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029273509979248047 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.017307281494140625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029748916625976562 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002892017364501953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01045536994934082 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02984023094177246 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002865791320800781 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009032011032104492 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02940201759338379 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001876354217529297 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009749174118041992 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029483795166015625 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002887248992919922 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00977182388305664 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030129194259643555 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018739700317382812 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008531570434570312 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02912616729736328 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001895427703857422 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.007842540740966797 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029395341873168945 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001857280731201172 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009565114974975586 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0294950008392334 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000179290771484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009067535400390625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02907729148864746 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019979476928710938 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.013347148895263672 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029699325561523438 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001823902130126953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009915351867675781 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02956533432006836 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001857280731201172 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010247945785522461 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02908611297607422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018072128295898438 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008844614028930664 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030405759811401367 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000179290771484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009911775588989258 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029238224029541016 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018143653869628906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009677410125732422 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029422283172607422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002918243408203125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.016501188278198242 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029936552047729492 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002913475036621094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009641647338867188 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02954888343811035 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001823902130126953 seconds[0m
+100/200 0.1 min
+[97m[INFO ] Processed Images Done taking 0.008963346481323242 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02944207191467285 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017762184143066406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009896278381347656 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02909064292907715 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001800060272216797 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009075641632080078 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029971599578857422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00918126106262207 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029100656509399414 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018358230590820312 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00951075553894043 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02921772003173828 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000179290771484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.007875204086303711 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030040979385375977 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001838207244873047 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008862495422363281 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02916693687438965 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001876354217529297 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.015894412994384766 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029868602752685547 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002827644348144531 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009731054306030273 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02972245216369629 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001895427703857422 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010331869125366211 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02976703643798828 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001785755157470703 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009456157684326172 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029161691665649414 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018453598022460938 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.02570176124572754 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029906511306762695 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00028967857360839844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008368492126464844 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029433727264404297 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019073486328125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009271860122680664 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029229402542114258 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001888275146484375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009137630462646484 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029317617416381836 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008975744247436523 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029422283172607422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0003001689910888672 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01055598258972168 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029479503631591797 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008675575256347656 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029955625534057617 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017786026000976562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009301424026489258 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02928304672241211 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018930435180664062 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009134769439697266 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02920389175415039 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018286705017089844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009889364242553711 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030193328857421875 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029349327087402344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010270118713378906 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029573678970336914 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018906593322753906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00904393196105957 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029474973678588867 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002887248992919922 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009703636169433594 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029596567153930664 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001773834228515625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009860992431640625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02974390983581543 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018215179443359375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009341716766357422 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029593706130981445 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002918243408203125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009795427322387695 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029942989349365234 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029015541076660156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009126901626586914 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02977585792541504 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019121170043945312 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009302616119384766 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029203176498413086 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018167495727539062 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00966787338256836 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029447555541992188 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009411334991455078 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03005361557006836 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001876354217529297 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009393453598022461 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029479026794433594 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018453598022460938 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009735107421875 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03068065643310547 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029087066650390625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009488105773925781 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0298464298248291 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019311904907226562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00846242904663086 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029499530792236328 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018095970153808594 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008241891860961914 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029528379440307617 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002911090850830078 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009528160095214844 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029737472534179688 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001819133758544922 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.016733169555664062 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029477357864379883 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001823902130126953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010370969772338867 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02955007553100586 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029587745666503906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00877070426940918 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029399633407592773 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008768320083618164 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02969646453857422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001811981201171875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011257171630859375 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029265165328979492 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001842975616455078 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008077383041381836 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029431819915771484 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002884864807128906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008890390396118164 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03112006187438965 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001938343048095703 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009119510650634766 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02960824966430664 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00028395652770996094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00930333137512207 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02925419807434082 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001881122589111328 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01086282730102539 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029538869857788086 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001800060272216797 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010190248489379883 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029635906219482422 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001823902130126953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010085344314575195 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02942371368408203 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002880096435546875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010973930358886719 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02956557273864746 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001895427703857422 seconds[0m
+150/200 0.1 min
+[97m[INFO ] Processed Images Done taking 0.00846099853515625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029995203018188477 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010354995727539062 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029522180557250977 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002636909484863281 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.013910055160522461 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0295102596282959 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029659271240234375 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010831117630004883 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029435396194458008 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018525123596191406 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010230302810668945 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030725479125976562 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002913475036621094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010779142379760742 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030146121978759766 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029778480529785156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01005864143371582 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029696226119995117 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018334388732910156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010619163513183594 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029132366180419922 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010191917419433594 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029668331146240234 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002875328063964844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01007080078125 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02997732162475586 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008515119552612305 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029323339462280273 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018310546875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008167505264282227 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029532909393310547 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018143653869628906 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.015375852584838867 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029605627059936523 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018405914306640625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008842706680297852 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030074596405029297 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002887248992919922 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011491537094116211 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029538631439208984 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002942085266113281 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009704351425170898 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.0293428897857666 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018262863159179688 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.016799211502075195 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02968454360961914 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018930435180664062 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01410675048828125 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029442787170410156 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017952919006347656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.006842851638793945 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029908180236816406 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01770639419555664 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02912449836730957 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.01130819320678711 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02937006950378418 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018739700317382812 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00960087776184082 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02950882911682129 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018262863159179688 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009310483932495117 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.031027555465698242 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002846717834472656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011208772659301758 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029334068298339844 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018715858459472656 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.007827043533325195 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029233694076538086 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001804828643798828 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009431123733520508 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030109882354736328 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00025916099548339844 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010683298110961914 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029333114624023438 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00871896743774414 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029523134231567383 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002923011779785156 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010389328002929688 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029492616653442383 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001785755157470703 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009637832641601562 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030114173889160156 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000186920166015625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008828163146972656 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02960348129272461 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00019121170043945312 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009195327758789062 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030047893524169922 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002162456512451172 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010069608688354492 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02964639663696289 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009747982025146484 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029383182525634766 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018644332885742188 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009311676025390625 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03007960319519043 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00023365020751953125 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009083032608032227 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029725074768066406 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001900196075439453 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010072708129882812 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029254674911499023 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001976490020751953 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010185956954956055 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03095698356628418 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002593994140625 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011579751968383789 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.030086278915405273 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00025463104248046875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00902104377746582 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029676437377929688 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001862049102783203 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009454965591430664 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02907872200012207 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001785755157470703 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.007885932922363281 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029707908630371094 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009508609771728516 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029340267181396484 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002856254577636719 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009627580642700195 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029397010803222656 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001952648162841797 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.011134624481201172 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029794931411743164 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018668174743652344 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.00998997688293457 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03008294105529785 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018596649169921875 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.008990764617919922 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.02917194366455078 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00017786026000976562 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.009735584259033203 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.029346466064453125 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0001800060272216797 seconds[0m
+[97m[INFO ] Processed Images Done taking 0.010143041610717773 seconds. Shape:  torch.Size([1, 3, 154, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.03061079978942871 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00018477439880371094 seconds[0m
+RESULT depth_da3_metric: delta1_medscaled_KITTI5k=0.9030487864582767 status=ok 
